@@ -1,0 +1,193 @@
+key,year,title,openalex_id,matched,has_abstract,G1,G2,G3,G4,G5,retrieved_by_any_group
+almuammar2026generative,2026,Generative artificial intelligence models: A survey,https://openalex.org/W7152641182,True,1,1,1,0,0,0,1
+taha2026multimodal,2026,Generative {AI} for multimodal content: A survey with empirical and experimental evaluations,https://openalex.org/W7138859237,True,1,1,0,0,0,0,1
+amini2026unified,2026,Toward a unified governing framework for modern artificial intelligence: A taxonomy-based cross-domain survey,https://openalex.org/W7164677788,True,1,0,0,0,0,0,0
+wei2025modular,2025,A modular perspective on the evolution of deep learning: Paradigm shifts and contributions to {AI},https://openalex.org/W4414611219,True,1,1,0,0,0,0,1
+strobel2024exploring,2024,Exploring generative artificial intelligence: A taxonomy and types,https://openalex.org/W4407074882,True,1,1,0,0,0,0,1
+bahdanau2015neural,2015,Neural machine translation by jointly learning to align and translate,https://openalex.org/W2133564696,True,1,0,0,0,0,0,0
+vaswani2017attention,2017,Attention is all you need,https://openalex.org/W2626778328,True,1,0,0,0,0,0,0
+brown2020language,2020,Language models are few-shot learners,https://openalex.org/W3030163527,True,1,0,0,0,0,0,0
+kaplan2020scaling,2020,Scaling laws for neural language models,https://openalex.org/W3001279689,True,1,0,0,0,1,0,1
+hoffmann2022training,2022,Training compute-optimal large language models,https://openalex.org/W7133225605,True,1,0,0,0,1,0,1
+bommasani2021opportunities,2021,On the opportunities and risks of foundation models,https://openalex.org/W3195577433,True,1,0,0,0,0,0,0
+ouyang2022training,2022,Training language models to follow instructions with human feedback,https://openalex.org/W7133211372,True,0,0,0,0,0,0,0
+bai2022constitutional,2022,Constitutional {AI}: Harmlessness from {AI} feedback,https://openalex.org/W4311991106,True,1,0,0,0,0,0,0
+rafailov2023direct,2023,Direct preference optimization: Your language model is secretly a reward model,https://openalex.org/W7133208539,True,1,0,0,1,0,0,1
+lewis2020retrieval,2020,Retrieval-augmented generation for knowledge-intensive {NLP} tasks,https://openalex.org/W3098425262,True,1,0,0,1,0,0,1
+driess2023palme,2023,{PaLM-E}: An embodied multimodal language model,https://openalex.org/W4323572061,True,1,0,0,0,0,0,0
+yao2022react,2023,{ReAct}: Synergizing reasoning and acting in language models,https://openalex.org/W4304195432,True,1,0,0,0,0,1,1
+fedus2021switch,2022,Switch transformers: Scaling to trillion parameter models with simple and efficient sparsity,https://openalex.org/W3119866685,True,1,0,0,0,0,0,0
+ho2020denoising,2020,Denoising diffusion probabilistic models,https://openalex.org/W3036167779,True,1,0,0,0,0,0,0
+lipman2022flow,2023,Flow matching for generative modeling,https://openalex.org/W4303647933,True,1,0,0,0,0,0,0
+iea2025energy,2025,Energy and {AI},https://openalex.org/W3018181611,True,0,0,0,0,0,0,0
+jumper2021highly,2021,Highly accurate protein structure prediction with {AlphaFold},https://openalex.org/W3177828909,True,1,0,0,0,0,0,0
+abramson2024accurate,2024,Accurate structure prediction of biomolecular interactions with {AlphaFold} 3,https://openalex.org/W4396721167,True,1,0,0,0,0,0,0
+lam2023graphcast,2023,Learning skillful medium-range global weather forecasting,https://openalex.org/W4388654737,True,1,0,0,0,0,0,0
+batatia2024foundation,2025,A foundation model for atomistic materials chemistry,https://openalex.org/W4416191329,True,1,0,0,0,0,0,0
+shannon1948mathematical,1948,A mathematical theory of communication,https://openalex.org/W2041404167,True,1,0,0,0,0,0,0
+robbins1951stochastic,1951,A stochastic approximation method,https://openalex.org/W1994616650,True,1,0,0,0,0,0,0
+goodfellow2016deep,2016,Deep Learning,https://openalex.org/W2919115771,True,0,0,0,0,0,0,0
+bishop2006pattern,2006,Pattern Recognition and Machine Learning,https://openalex.org/W4212863985,True,0,0,0,0,0,0,0
+hastie2009elements,2009,The Elements of Statistical Learning,https://openalex.org/W1480376833,True,0,0,0,0,0,0,0
+turing1950computing,1950,Computing machinery and intelligence,https://openalex.org/W4307979480,True,0,0,0,0,0,0,0
+mccarthy2006proposal,2006,"A proposal for the {Dartmouth} summer research project on artificial intelligence, {August} 31, 1955",,False,0,0,0,0,0,0,0
+newell1976computer,1976,Computer science as empirical inquiry: Symbols and search,https://openalex.org/W1968079292,True,1,0,0,0,0,0,0
+buchanan1984rule,,Rule-Based Expert Systems: The {MYCIN} Experiments of the {Stanford} Heuristic Programming Project,https://openalex.org/W1549872659,True,0,0,0,0,0,0,0
+russell2021artificial,,Artificial Intelligence: A Modern Approach,https://openalex.org/W3021909058,True,1,0,0,0,0,0,0
+garcez2023neurosymbolic,2023,Neurosymbolic {AI}: The 3rd wave,https://openalex.org/W3113149630,True,0,0,0,0,0,0,0
+pearl1988probabilistic,,Probabilistic Reasoning in Intelligent Systems: Networks of Plausible Inference,https://openalex.org/W2159080219,True,1,0,0,0,0,0,0
+cortes1995support,1995,Support-vector networks,https://openalex.org/W4239510810,True,0,0,0,0,0,0,0
+vapnik1998statistical,,Statistical Learning Theory,https://openalex.org/W2148603752,True,1,0,0,0,0,0,0
+breiman2001random,2001,Random forests,https://openalex.org/W2911964244,True,0,0,0,0,0,0,0
+mcculloch1943logical,1943,A logical calculus of the ideas immanent in nervous activity,https://openalex.org/W1995341919,True,0,0,0,0,0,0,0
+rosenblatt1958perceptron,1958,The perceptron: A probabilistic model for information storage and organization in the brain,https://openalex.org/W2040870580,True,1,0,0,0,0,0,0
+rumelhart1986learning,1986,Learning representations by back-propagating errors,https://openalex.org/W1498436455,True,0,0,0,0,0,0,0
+bengio1994learning,1994,Learning long-term dependencies with gradient descent is difficult,https://openalex.org/W2107878631,True,1,0,0,0,0,0,0
+hochreiter1997long,1997,Long short-term memory,https://openalex.org/W2064675550,True,1,0,0,0,0,0,0
+lecun1998gradient,1998,Gradient-based learning applied to document recognition,https://openalex.org/W2112796928,True,1,0,1,0,0,0,1
+hinton2006reducing,2006,Reducing the dimensionality of data with neural networks,https://openalex.org/W2100495367,True,1,0,0,0,0,0,0
+krizhevsky2012imagenet,,{ImageNet} classification with deep convolutional neural networks,https://openalex.org/W2163605009,True,1,0,0,0,0,0,0
+bengio2013representation,2013,Representation learning: A review and new perspectives,https://openalex.org/W2163922914,True,1,0,0,0,0,0,0
+mikolov2013efficient,2013,Efficient estimation of word representations in vector space,https://openalex.org/W1614298861,True,1,0,0,0,0,0,0
+sutskever2014sequence,2014,Sequence to sequence learning with neural networks,https://openalex.org/W2130942839,True,1,0,0,0,0,0,0
+cho2014learning,2014,Learning phrase representations using {RNN} encoder--decoder for statistical machine translation,https://openalex.org/W2157331557,True,1,0,0,0,0,0,0
+lecun2015deep,2015,Deep learning,https://openalex.org/W2919115771,True,0,0,0,0,0,0,0
+he2016deep,2016,Deep residual learning for image recognition,https://openalex.org/W2194775991,True,1,0,0,0,0,0,0
+luong2015effective,2015,Effective approaches to attention-based neural machine translation,https://openalex.org/W1902237438,True,1,0,0,0,0,0,0
+ba2016layer,2016,Layer normalization,https://openalex.org/W3037932933,True,1,0,0,0,0,0,0
+dosovitskiy2021image,2021,An image is worth 16x16 words: Transformers for image recognition at scale,https://openalex.org/W3094502228,True,1,0,0,0,0,0,0
+dao2022flashattention,2022,{FlashAttention}: Fast and memory-efficient exact attention with {IO}-awareness,https://openalex.org/W7133227460,True,1,0,0,0,0,0,0
+gu2022efficiently,2022,Efficiently modeling long sequences with structured state spaces,https://openalex.org/W3209374680,True,1,0,0,0,0,0,0
+gu2023mamba,2023,Mamba: Linear-time sequence modeling with selective state spaces,https://openalex.org/W4389326242,True,1,0,0,0,0,0,0
+peng2023rwkv,2023,{RWKV}: Reinventing {RNNs} for the Transformer era,https://openalex.org/W4389524555,True,1,0,0,0,0,0,0
+devlin2019bert,2019,{BERT}: Pre-training of deep bidirectional Transformers for language understanding,https://openalex.org/W2896457183,True,1,0,0,0,0,0,0
+radford2018improving,2018,Improving language understanding by generative pre-training,,False,0,0,0,0,0,0,0
+radford2019language,2019,Language models are unsupervised multitask learners,,False,0,0,0,0,0,0,0
+raffel2020exploring,2020,Exploring the limits of transfer learning with a unified text-to-text Transformer,https://openalex.org/W2981852735,True,1,0,0,0,0,0,0
+chen2020simple,2020,A simple framework for contrastive learning of visual representations,https://openalex.org/W3034978746,True,1,0,0,0,0,0,0
+he2022masked,2022,Masked autoencoders are scalable vision learners,https://openalex.org/W4226002507,True,1,0,0,0,0,0,0
+rae2021scaling,2021,"Scaling language models: Methods, analysis \& insights from training {Gopher}",https://openalex.org/W4226146865,True,1,0,0,0,0,0,0
+chowdhery2023palm,2023,{PaLM}: Scaling language modeling with pathways,https://openalex.org/W4224308101,True,1,0,0,0,0,0,0
+touvron2023llama,2023,{LLaMA}: Open and efficient foundation language models,https://openalex.org/W4322718191,True,1,0,0,0,0,0,0
+dubey2024llama,2024,The {Llama} 3 herd of models,https://openalex.org/W4401306886,True,1,0,0,0,0,0,0
+jiang2024mixtral,2024,Mixtral of experts,https://openalex.org/W4390723197,True,1,0,0,0,0,0,0
+liu2024deepseekv3,2024,{DeepSeek-V3} technical report,https://openalex.org/W4405903187,True,1,0,0,0,0,0,0
+openai2023gpt4,2023,{GPT-4} technical report,https://openalex.org/W4327810158,True,1,0,0,0,0,0,0
+team2023gemini,2023,Gemini: A family of highly capable multimodal models,https://openalex.org/W4390041933,True,1,0,0,0,0,0,0
+wei2022emergent,2022,Emergent abilities of large language models,https://openalex.org/W4283026156,True,1,0,0,0,0,0,0
+schaeffer2023emergent,2023,Are emergent abilities of large language models a mirage?,https://openalex.org/W7133219754,True,1,0,0,0,0,0,0
+zhao2023survey,2023,A survey of large language models,https://openalex.org/W4362515116,True,1,1,1,0,0,0,1
+kingma2014auto,2014,Auto-encoding variational {Bayes},https://openalex.org/W1959608418,True,1,0,0,0,0,0,0
+goodfellow2014generative,2014,Generative adversarial nets,https://openalex.org/W4320013936,True,0,0,0,0,0,0,0
+rezende2015variational,2015,Variational inference with normalizing flows,https://openalex.org/W2963090522,True,1,0,0,0,0,0,0
+dinh2017density,2017,Density estimation using {Real NVP},https://openalex.org/W2409550820,True,1,0,0,0,0,0,0
+sohldickstein2015deep,2015,Deep unsupervised learning using nonequilibrium thermodynamics,https://openalex.org/W2962736171,True,1,0,0,0,0,0,0
+song2021score,2021,Score-based generative modeling through stochastic differential equations,https://openalex.org/W3110257065,True,1,0,0,0,0,0,0
+rombach2022high,2022,High-resolution image synthesis with latent diffusion models,https://openalex.org/W4312933868,True,1,0,0,0,0,0,0
+oord2016wavenet,2016,{WaveNet}: A generative model for raw audio,https://openalex.org/W2519091744,True,1,0,0,0,0,0,0
+hestness2017deep,2017,"Deep learning scaling is predictable, empirically",https://openalex.org/W2775461895,True,1,0,0,0,0,0,0
+besiroglu2024chinchilla,2024,Chinchilla scaling: A replication attempt,https://openalex.org/W4394907038,True,1,0,0,0,0,0,0
+muennighoff2023scaling,2023,Scaling data-constrained language models,https://openalex.org/W7133188041,True,1,0,0,0,1,0,1
+sardana2024beyond,2024,Beyond {Chinchilla}-optimal: Accounting for inference in language model scaling laws,https://openalex.org/W4390528803,True,1,0,0,0,1,0,1
+villalobos2022will,,Position: Will we run out of data? {L}imits of {LLM} scaling based on human-generated data,,False,0,0,0,0,0,0,0
+shumailov2024ai,2024,{AI} models collapse when trained on recursively generated data,https://openalex.org/W4400949264,True,1,0,0,0,0,0,0
+shazeer2017outrageously,2017,Outrageously large neural networks: The sparsely-gated mixture-of-experts layer,https://openalex.org/W2581624817,True,1,0,0,0,0,0,0
+lepikhin2021gshard,2021,{GShard}: Scaling giant models with conditional computation and automatic sharding,https://openalex.org/W3040573126,True,1,0,0,0,0,0,0
+houlsby2019parameter,2019,Parameter-efficient transfer learning for {NLP},https://openalex.org/W2913946806,True,1,0,0,0,0,0,0
+hu2022lora,2022,{LoRA}: Low-rank adaptation of large language models,https://openalex.org/W3168867926,True,1,0,0,0,0,0,0
+dettmers2023qlora,2023,{QLoRA}: Efficient finetuning of quantized {LLMs},https://openalex.org/W7133233472,True,1,0,0,0,0,0,0
+frantar2023gptq,2023,{GPTQ}: Accurate post-training quantization for generative pre-trained Transformers,https://openalex.org/W4307934016,True,1,0,0,0,0,0,0
+hinton2015distilling,2015,Distilling the knowledge in a neural network,https://openalex.org/W1821462560,True,1,0,0,0,0,0,0
+sutton2018reinforcement,,Reinforcement Learning: An Introduction,https://openalex.org/W4214717370,True,0,0,0,0,0,0,0
+mnih2015human,2015,Human-level control through deep reinforcement learning,https://openalex.org/W2145339207,True,0,0,0,0,0,0,0
+silver2016mastering,2016,Mastering the game of {Go} with deep neural networks and tree search,https://openalex.org/W2257979135,True,0,0,0,0,0,0,0
+christiano2017deep,2017,Deep reinforcement learning from human preferences,https://openalex.org/W2626804490,True,1,0,0,0,0,0,0
+schulman2017proximal,2017,Proximal policy optimization algorithms,https://openalex.org/W2736601468,True,1,0,0,0,0,0,0
+stiennon2020learning,2020,Learning to summarize from human feedback,https://openalex.org/W3082115681,True,1,0,0,0,0,0,0
+wei2022finetuned,2022,Finetuned language models are zero-shot learners,https://openalex.org/W3198002980,True,1,0,0,0,0,0,0
+casper2023open,2023,Open problems and fundamental limitations of reinforcement learning from human feedback,https://openalex.org/W4385436553,True,1,1,0,1,0,0,1
+wei2022chain,2022,Chain-of-thought prompting elicits reasoning in large language models,https://openalex.org/W7133224126,True,1,0,0,0,0,0,0
+wang2023self,2023,Self-consistency improves chain of thought reasoning in language models,https://openalex.org/W4221161695,True,1,0,0,0,0,0,0
+yao2023tree,2023,Tree of thoughts: Deliberate problem solving with large language models,https://openalex.org/W7133209886,True,1,1,0,0,0,0,1
+snell2024scaling,,Scaling {LLM} test-time compute optimally can be more effective than scaling parameters for reasoning,,False,0,0,0,0,0,0,0
+openai2024o1,2024,{OpenAI o1} system card,https://openalex.org/W4405766390,True,1,0,0,0,0,0,0
+guo2025deepseekr1,2025,{DeepSeek-R1} incentivizes reasoning in {LLMs} through reinforcement learning,https://openalex.org/W4414281281,True,1,1,0,0,0,0,1
+turpin2023language,2023,Language models don't always say what they think: Unfaithful explanations in chain-of-thought prompting,,False,0,0,0,0,0,0,0
+guu2020retrieval,2020,Retrieval augmented language model pre-training,https://openalex.org/W3034671305,True,0,0,0,0,0,0,0
+karpukhin2020dense,2020,Dense passage retrieval for open-domain question answering,https://openalex.org/W3015883388,True,1,0,0,0,0,0,0
+borgeaud2022improving,2022,Improving language models by retrieving from trillions of tokens,https://openalex.org/W4226082499,True,1,0,0,0,0,0,0
+asai2024selfrag,2024,"Self-{RAG}: Learning to retrieve, generate, and critique through self-reflection",https://openalex.org/W4387800173,True,1,1,0,1,0,0,1
+gao2023retrieval,2023,Retrieval-augmented generation for large language models: A survey,https://openalex.org/W4389984066,True,1,1,0,1,0,1,1
+schick2023toolformer,2023,Toolformer: Language models can teach themselves to use tools,https://openalex.org/W7133214447,True,1,0,0,0,0,0,0
+anthropic2024mcp,2024,Introducing the {Model Context Protocol},,False,0,0,0,0,0,0,0
+radford2021learning,2021,Learning transferable visual models from natural language supervision,https://openalex.org/W3135367836,True,1,0,0,0,0,0,0
+alayrac2022flamingo,2022,Flamingo: A visual language model for few-shot learning,https://openalex.org/W4225323055,True,1,0,0,0,0,0,0
+ramesh2022hierarchical,2022,Hierarchical text-conditional image generation with {CLIP} latents,https://openalex.org/W4224035735,True,1,0,0,0,0,0,0
+brohan2023rt2,2023,{RT-2}: Vision-language-action models transfer web knowledge to robotic control,https://openalex.org/W4385473486,True,1,0,0,1,0,0,1
+ha2018world,2018,World models,https://openalex.org/W2795843265,True,1,0,0,0,0,0,0
+hafner2023mastering,2025,Mastering diverse control tasks through world models,https://openalex.org/W4409147637,True,1,0,0,0,0,0,0
+lecun2022path,2022,A path towards autonomous machine intelligence,,False,0,0,0,0,0,0,0
+shinn2023reflexion,2023,Reflexion: Language agents with verbal reinforcement learning,https://openalex.org/W7133222210,True,1,1,0,0,0,0,1
+park2023generative,2023,Generative agents: Interactive simulacra of human behavior,https://openalex.org/W4387835442,True,1,0,0,0,0,0,0
+wang2024survey,2024,A survey on large language model based autonomous agents,https://openalex.org/W4393065402,True,1,1,0,0,0,0,1
+xi2023rise,,The rise and potential of large language model based agents: A survey,https://openalex.org/W4406800520,True,0,1,0,0,0,0,1
+zhou2024webarena,2024,{WebArena}: A realistic web environment for building autonomous agents,https://openalex.org/W7236514781,True,1,0,0,0,0,0,0
+jimenez2024swebench,2024,{SWE-bench}: Can language models resolve real-world {GitHub} issues?,https://openalex.org/W4387561453,True,1,0,0,0,0,0,0
+xie2024osworld,2024,{OSWorld}: Benchmarking multimodal agents for open-ended tasks in real computer environments,https://openalex.org/W4415797693,True,1,0,0,0,0,0,0
+liu2024agentbench,2024,{AgentBench}: Evaluating {LLMs} as agents,https://openalex.org/W4385682136,True,1,0,0,1,0,0,1
+kapoor2024agents,,{AI} agents that matter,https://openalex.org/W4400337927,True,1,0,0,0,0,0,0
+chan2023harms,2023,Harms from increasingly agentic algorithmic systems,https://openalex.org/W4376632242,True,1,0,0,0,0,0,0
+lin2023evolutionary,2023,Evolutionary-scale prediction of atomic-level protein structure with a language model,https://openalex.org/W4327550249,True,1,0,0,0,0,0,0
+watson2023novo,2023,De novo design of protein structure and function with {RFdiffusion},https://openalex.org/W4383957026,True,1,0,0,0,0,0,0
+bi2023accurate,2023,Accurate medium-range global weather forecasting with {3D} neural networks,https://openalex.org/W4383218913,True,1,0,0,0,0,0,0
+price2025probabilistic,2025,Probabilistic weather forecasting with machine learning,https://openalex.org/W4405031167,True,1,0,0,0,0,0,0
+merchant2023scaling,2023,Scaling deep learning for materials discovery,https://openalex.org/W4389132751,True,1,0,0,0,0,0,0
+trinh2024solving,2024,Solving olympiad geometry without human demonstrations,https://openalex.org/W4390940921,True,1,0,0,0,0,0,0
+romeraparedes2024mathematical,2024,Mathematical discoveries from program search with large language models,https://openalex.org/W4389727268,True,1,0,0,0,0,1,1
+boiko2023autonomous,2023,Autonomous chemical research with large language models,https://openalex.org/W4389991792,True,1,0,0,0,0,0,0
+ji2023survey,2023,Survey of hallucination in natural language generation,https://openalex.org/W4309674289,True,1,0,1,0,0,1,1
+huang2023survey,2025,"A survey on hallucination in large language models: Principles, taxonomy, challenges, and open questions",https://openalex.org/W4404534210,True,1,1,0,0,0,1,1
+kalai2024calibrated,2024,Calibrated language models must hallucinate,https://openalex.org/W4399521940,True,1,0,0,0,0,1,1
+lin2022truthfulqa,2022,{TruthfulQA}: Measuring how models mimic human falsehoods,https://openalex.org/W3201174429,True,1,0,0,0,0,0,0
+guo2017calibration,2017,On calibration of modern neural networks,https://openalex.org/W2626967530,True,1,0,0,0,0,0,0
+kadavath2022language,2022,Language models (mostly) know what they know,https://openalex.org/W4285429195,True,1,0,0,0,0,1,1
+bender2021dangers,2021,On the dangers of stochastic parrots: Can language models be too big?,https://openalex.org/W3133702157,True,1,0,0,0,0,0,0
+weidinger2021ethical,2021,Ethical and social risks of harm from language models,https://openalex.org/W4226112058,True,1,0,0,0,0,0,0
+mitchell2019model,2019,Model cards for model reporting,https://openalex.org/W2897042519,True,1,0,0,0,0,0,0
+gebru2021datasheets,2021,Datasheets for datasets,https://openalex.org/W2795038878,True,1,0,0,0,0,0,0
+doshivelez2017towards,2017,Towards a rigorous science of interpretable machine learning,https://openalex.org/W2594475271,True,1,0,0,0,0,0,0
+lundberg2017unified,2017,A unified approach to interpreting model predictions,https://openalex.org/W2618851150,True,1,0,0,0,0,0,0
+jain2019attention,2019,Attention is not explanation,https://openalex.org/W2934842096,True,1,0,0,0,0,0,0
+olah2020zoom,2020,Zoom in: An introduction to circuits,https://openalex.org/W3010694149,True,0,0,0,0,0,0,0
+templeton2024scaling,2024,Scaling monosemanticity: Extracting interpretable features from {Claude 3 Sonnet},https://openalex.org/W7162776923,True,1,0,0,0,1,0,1
+carlini2021extracting,2021,Extracting training data from large language models,https://openalex.org/W3112689365,True,1,0,0,0,0,0,0
+greshake2023not,2023,Not what you've signed up for: Compromising real-world {LLM}-integrated applications with indirect prompt injection,,False,0,0,0,0,0,0,0
+zou2023universal,2023,Universal and transferable adversarial attacks on aligned language models,https://openalex.org/W4385374425,True,1,0,0,0,0,0,0
+hendrycks2021measuring,2021,Measuring massive multitask language understanding,https://openalex.org/W3121904249,True,1,0,0,0,0,0,0
+liang2023holistic,2023,Holistic evaluation of language models,https://openalex.org/W4320003957,True,1,0,0,0,0,1,1
+srivastava2023beyond,2023,Beyond the imitation game: Quantifying and extrapolating the capabilities of language models,https://openalex.org/W4281690148,True,1,0,0,0,0,1,1
+oren2024proving,2024,Proving test set contamination in black box language models,https://openalex.org/W4387994765,True,1,0,0,0,0,0,0
+amodei2016concrete,2016,Concrete problems in {AI} safety,https://openalex.org/W2462906003,True,1,0,0,0,0,0,0
+shevlane2023model,2023,Model evaluation for extreme risks,https://openalex.org/W4378474292,True,1,0,0,0,0,0,0
+raji2020closing,2020,Closing the {AI} accountability gap: Defining an end-to-end framework for internal algorithmic auditing,https://openalex.org/W3001807593,True,1,0,0,0,0,0,0
+strubell2019energy,2019,Energy and policy considerations for deep learning in {NLP},https://openalex.org/W2948223045,True,1,0,0,0,0,0,0
+patterson2021carbon,2021,Carbon emissions and large neural network training,https://openalex.org/W3156891177,True,1,0,0,0,0,0,0
+nist2023airmf,2023,Artificial Intelligence Risk Management Framework ({AI RMF} 1.0),,False,0,0,0,0,0,0,0
+eu2024aiact,2024,Regulation ({EU}) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act),https://openalex.org/W7111574106,True,0,0,0,0,0,0,0
+kaddour2023challenges,2023,Challenges and applications of large language models,https://openalex.org/W4384920109,True,1,0,0,0,0,0,0
+sutton2019bitter,2019,The bitter lesson,https://openalex.org/W2085010147,True,1,0,0,0,0,0,0
+abouali2026agentic,2026,"Agentic {AI}: A comprehensive survey of architectures, applications, and future directions",https://openalex.org/W4416209823,True,1,0,0,1,0,0,1
+williams2026lafdata,2026,Code and data for: A Comprehensive Roadmap to Generative {AI}: A Layered Abstraction Framework from Mathematical Foundations to Agentic Systems,https://openalex.org/W7225228566,True,1,1,0,0,0,0,1
+kwa2025measuring,2025,Measuring {AI} ability to complete long software tasks,https://openalex.org/W7197039518,True,0,0,0,0,0,0,0
+chen2025reasoning,2025,Reasoning models don't always say what they think,,False,0,0,0,0,0,0,0
+cemri2025multiagent,2025,Why do multi-agent {LLM} systems fail?,https://openalex.org/W7196981818,True,0,0,0,0,0,0,0
+schaeffer2025robustness,2025,Evaluating the robustness of {Chinchilla} compute-optimal scaling,,False,0,0,0,0,0,0,0
+pearce2024reconciling,2024,Reconciling {Kaplan} and {Chinchilla} scaling laws,https://openalex.org/W4399911984,True,1,0,0,0,1,0,1
+porian2024resolving,2024,Resolving discrepancies in compute-optimal scaling of language models,https://openalex.org/W4415796118,True,1,0,0,0,1,0,1
+black2025pi0,2025,$\pi_0$: A vision-language-action flow model for general robot control,,False,0,0,0,0,0,0,0
+gemini2025robotics,2025,Gemini Robotics: Bringing {AI} into the physical world,https://openalex.org/W4409015946,True,1,0,0,1,0,0,1
+debenedetti2024agentdojo,2024,{AgentDojo}: A dynamic environment to evaluate prompt injection attacks and defenses for {LLM} agents,https://openalex.org/W4415796822,True,0,0,0,1,0,0,1
+gottweis2025coscientist,2025,Towards an {AI} co-scientist,,False,0,0,0,0,0,0,0
+singh2025agenticrag,2025,Agentic retrieval-augmented generation: A survey on agentic {RAG},https://openalex.org/W4406542750,True,1,1,0,1,0,0,1
+yao2025taubench,2025,$\tau$-bench: A benchmark for tool-agent-user interaction in real-world domains,,False,0,0,0,0,0,0,0
+cohen1960coefficient,1960,A coefficient of agreement for nominal scales,https://openalex.org/W2053154970,True,0,0,0,0,0,0,0

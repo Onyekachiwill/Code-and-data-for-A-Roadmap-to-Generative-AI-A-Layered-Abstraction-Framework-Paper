@@ -1,0 +1,36 @@
+{
+  "run_date": "2026-12-04",
+  "cutoff": "2026-09-30",
+  "groups": {
+    "G1 Reviews and taxonomies": {
+      "openalex_query": "(\"generative AI\" OR \"generative artificial intelligence\" OR \"foundation model\" OR \"large language model\") AND (review OR survey OR taxonomy OR framework)",
+      "openalex_records": 169856,
+      "arxiv_query": "(( (ti:\"generative AI\" OR abs:\"generative AI\") OR (ti:\"generative artificial intelligence\" OR abs:\"generative artificial intelligence\") OR (ti:\"foundation model\" OR abs:\"foundation model\") OR (ti:\"large language model\" OR abs:\"large language model\") ) AND ( (ti:review OR abs:review) OR (ti:survey OR abs:survey) OR (ti:taxonomy OR abs:taxonomy) OR (ti:framework OR abs:framework) )) AND (cat:cs.LG OR cat:cs.CL OR cat:cs.AI)",
+      "arxiv_records": 31718
+    },
+    "G2 Layer-defining techniques": {
+      "openalex_query": "(\"attention mechanism\" OR transformer OR \"state space model\" OR \"self-supervised\" OR \"diffusion model\") AND (review OR survey)",
+      "openalex_records": 34223,
+      "arxiv_query": "(( (ti:\"attention mechanism\" OR abs:\"attention mechanism\") OR (ti:transformer OR abs:transformer) OR (ti:\"state space model\" OR abs:\"state space model\") OR (ti:\"self-supervised\" OR abs:\"self-supervised\") OR (ti:\"diffusion model\" OR abs:\"diffusion model\") ) AND ( (ti:review OR abs:review) OR (ti:survey OR abs:survey) )) AND (cat:cs.LG OR cat:cs.CL OR cat:cs.AI)",
+      "arxiv_records": 2666
+    },
+    "G3 Upper layers": {
+      "openalex_query": "(\"retrieval-augmented generation\" OR RLHF OR \"preference optimization\" OR \"reasoning model\" OR \"tool use\" OR \"multimodal large language model\" OR \"vision-language-action\" OR \"LLM agent\" OR \"agentic AI\")",
+      "openalex_records": 250600,
+      "arxiv_query": "(( (ti:\"retrieval-augmented generation\" OR abs:\"retrieval-augmented generation\") OR (ti:RLHF OR abs:RLHF) OR (ti:\"preference optimization\" OR abs:\"preference optimization\") OR (ti:\"reasoning model\" OR abs:\"reasoning model\") OR (ti:\"tool use\" OR abs:\"tool use\") OR (ti:\"multimodal large language model\" OR abs:\"multimodal large language model\") OR (ti:\"vision-language-action\" OR abs:\"vision-language-action\") OR (ti:\"LLM agent\" OR abs:\"LLM agent\") OR (ti:\"agentic AI\" OR abs:\"agentic AI\") )) AND (cat:cs.LG OR cat:cs.CL OR cat:cs.AI)",
+      "arxiv_records": 20545
+    },
+    "G4 Scaling": {
+      "openalex_query": "(\"scaling law\" OR \"compute-optimal\") AND (\"language model\" OR transformer)",
+      "openalex_records": 1474,
+      "arxiv_query": "(( (ti:\"scaling law\" OR abs:\"scaling law\") OR (ti:\"compute-optimal\" OR abs:\"compute-optimal\") ) AND ( (ti:\"language model\" OR abs:\"language model\") OR (ti:transformer OR abs:transformer) )) AND (cat:cs.LG OR cat:cs.CL OR cat:cs.AI)",
+      "arxiv_records": 837
+    },
+    "G5 Limitations": {
+      "openalex_query": "(hallucination OR calibration OR \"benchmark contamination\" OR \"prompt injection\" OR \"chain-of-thought faithfulness\" OR \"data centre electricity\" OR \"data center electricity\") AND (\"language model\" OR \"AI system\")",
+      "openalex_records": 26362,
+      "arxiv_query": "(( (ti:hallucination OR abs:hallucination) OR (ti:calibration OR abs:calibration) OR (ti:\"benchmark contamination\" OR abs:\"benchmark contamination\") OR (ti:\"prompt injection\" OR abs:\"prompt injection\") OR (ti:\"chain-of-thought faithfulness\" OR abs:\"chain-of-thought faithfulness\") OR (ti:\"data centre electricity\" OR abs:\"data centre electricity\") OR (ti:\"data center electricity\" OR abs:\"data center electricity\") ) AND ( (ti:\"language model\" OR abs:\"language model\") OR (ti:\"AI system\" OR abs:\"AI system\") )) AND (cat:cs.LG OR cat:cs.CL OR cat:cs.AI)",
+      "arxiv_records": 7999
+    }
+  }
+}

@@ -68,6 +68,7 @@ uses empirical data. The solid arrows of Figure 1 follow the dependency shares i
 - Redrew Figure 1 (trunk with branches), Figure 2 (sensitivity) and Figure 6 (dependency panel).
 - Added the literature search script and its output; added the corpus summary script.
 - Updated the bibliography (13 references added, 8 preprints replaced by published versions).
+- Removed internal notes from two bibliography entries and gave the Zenodo record its revised title (second review round).
 
 ## Licences
 

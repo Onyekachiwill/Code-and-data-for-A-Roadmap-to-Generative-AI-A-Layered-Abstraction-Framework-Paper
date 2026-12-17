@@ -1,0 +1,4 @@
+fit,E,A,B,alpha,beta,source_key,source_locator
+Hoffmann et al. (2022) Approach 3,1.6934,406.4,410.7,0.3392,0.2849,hoffmann2022training,"Eq. 10 / Sec. 3.3 (unrounded values as reported in Besiroglu et al. 2024, Table 1)"
+Besiroglu et al. (2024) refit,1.8172,482.01,2085.43,0.3478,0.3658,besiroglu2024chinchilla,"Sec. 3 refit on reconstructed data, outliers excluded"
+Hoffmann et al. (2022) Approach 3 rounded as printed,1.69,406.4,410.7,0.34,0.28,hoffmann2022training,"Eq. 10, constants as printed in the paper body (rounded)"
