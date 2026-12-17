@@ -1,0 +1,34 @@
+compute_flops,case,tokens_per_param
+1e+23,Hoffmann et al. (2022) Approach 3,50.7
+1e+23,Besiroglu et al. (2024) refit,19.2
+1e+23,Hoffmann et al. (2022) Approach 3 rounded as printed,78.2
+1e+23,"Refit, A -1 SE",44.4
+1e+23,"Refit, A +1 SE",10.1
+1e+23,"Refit, B -1 SE",1.3
+1e+23,"Refit, B +1 SE",74.3
+1e+23,"Refit, alpha -1 SE",5.7
+1e+23,"Refit, alpha +1 SE",61.4
+1e+23,"Refit, beta -1 SE",77.8
+1e+23,"Refit, beta +1 SE",5.1
+1e+24,Hoffmann et al. (2022) Approach 3,62.0
+1e+24,Besiroglu et al. (2024) refit,18.1
+1e+24,Hoffmann et al. (2022) Approach 3 rounded as printed,97.7
+1e+24,"Refit, A -1 SE",41.9
+1e+24,"Refit, A +1 SE",9.5
+1e+24,"Refit, B -1 SE",1.2
+1e+24,"Refit, B +1 SE",70.1
+1e+24,"Refit, alpha -1 SE",5.0
+1e+24,"Refit, alpha +1 SE",61.8
+1e+24,"Refit, beta -1 SE",78.4
+1e+24,"Refit, beta +1 SE",4.5
+1e+25,Hoffmann et al. (2022) Approach 3,75.7
+1e+25,Besiroglu et al. (2024) refit,17.1
+1e+25,Hoffmann et al. (2022) Approach 3 rounded as printed,122.1
+1e+25,"Refit, A -1 SE",39.6
+1e+25,"Refit, A +1 SE",9.0
+1e+25,"Refit, B -1 SE",1.1
+1e+25,"Refit, B +1 SE",66.2
+1e+25,"Refit, alpha -1 SE",4.4
+1e+25,"Refit, alpha +1 SE",62.2
+1e+25,"Refit, beta -1 SE",78.9
+1e+25,"Refit, beta +1 SE",4.0

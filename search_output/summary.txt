@@ -1,0 +1,22 @@
+Search run on 2026-12-04 (publication cut-off 2026-09-30)
+
+Records per group (OpenAlex / arXiv):
+  G1 Reviews and taxonomies: 169,856 / 31718
+  G2 Layer-defining techniques: 34,223 / 2666
+  G3 Upper layers: 250,600 / 20545
+  G4 Scaling: 1,474 / 837
+  G5 Limitations: 26,362 / 7999
+  Sum over groups (OpenAlex, before removing overlap): 482,515
+
+Cited works: 192; matched to an OpenAlex record: 177; with an abstract in OpenAlex: 152
+(Coverage = the work's OpenAlex title and abstract contain the keyword group, checked locally with
+ the same terms; works without an abstract in OpenAlex are checked on the title only.)
+Retrieved by at least one group: 38 of 192 (20%)
+  of which works published 2017 or later: 36 of 146 (25%)
+Preprints with a published version found: 2 (see published_versions.csv)
+
+Sentence for Section 2.2 (check the numbers, then paste):
+  A structured search of OpenAlex and arXiv with these query groups, run on 2026-12-04 and
+  limited to works published by 2026-09-30, returned between 1,474
+  and 250,600 OpenAlex records per group. It retrieved 38 of
+  the 192 cited works (20%), and 36 of the 146 published since 2017.

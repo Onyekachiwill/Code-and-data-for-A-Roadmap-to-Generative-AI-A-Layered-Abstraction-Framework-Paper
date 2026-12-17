@@ -1,0 +1,9 @@
+quantity,estimate,standard_error,source_key,source_locator
+A,482.01,124.58,besiroglu2024chinchilla,"Table 1 (bootstrap SE, 4000 resamples)"
+B,2085.43,1293.23,besiroglu2024chinchilla,"Table 1"
+E,1.8172,0.03,besiroglu2024chinchilla,"Table 1"
+alpha,0.3478,0.02,besiroglu2024chinchilla,"Table 1"
+beta,0.3658,0.02,besiroglu2024chinchilla,"Table 1"
+a=beta/(alpha+beta),0.5126,0.018,besiroglu2024chinchilla,"Table 1 and Sec. 3"
+tokens_per_param_80CI_low_at_1e26,4,,besiroglu2024chinchilla,"Sec. 3: ratio between 4 and 40 for models trained on 1e26 FLOP or more (80% CI, bootstrap with covariance)"
+tokens_per_param_80CI_high_at_1e26,40,,besiroglu2024chinchilla,"Sec. 3"

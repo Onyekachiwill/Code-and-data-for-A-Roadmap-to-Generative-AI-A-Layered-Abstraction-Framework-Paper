@@ -1,0 +1,16 @@
+model,year,arxiv_month,params_total_B,params_active_B,train_tokens_B,architecture,source_key,source_locator,locator_checked_online_2026_11_04
+Transformer (big),2017,2017-06,0.213,0.213,,dense,vaswani2017attention,"Table 3, 'big' model: 213M parameters",no (recheck against PDF)
+BERT-Large,2018,2018-10,0.340,0.340,,dense,devlin2019bert,Sec. 3: BERT_LARGE total parameters 340M,no (recheck against PDF)
+GPT-2,2019,2019-02,1.5,1.5,,dense,radford2019language,Table 2: largest model 1542M parameters,no (recheck against PDF)
+T5-11B,2019,2019-10,11,11,,dense,raffel2020exploring,Sec. 3.7: 11 billion parameter variant,no (recheck against PDF)
+GPT-3,2020,2020-05,175,175,300,dense,brown2020language,Table 2.1 (175B); Sec. 2.2: trained on 300B tokens,no (recheck against PDF)
+Switch-C,2021,2021-01,1571,,,sparse MoE,fedus2021switch,Table 9: Switch-C 1571B parameters,no (recheck against PDF)
+Gopher,2021,2021-12,280,280,300,dense,rae2021scaling,Table 1 (280B); trained on 300B tokens,no (recheck against PDF)
+MT-NLG,2022,2022-01,530,530,270,dense,smith2022using,Abstract (530B); Sec. 3: 270B training tokens,no (recheck against PDF)
+Chinchilla,2022,2022-03,70,70,1400,dense,hoffmann2022training,"Sec. 4: 70B parameters, 1.4T tokens",no (recheck against PDF)
+PaLM,2022,2022-04,540,540,780,dense,chowdhery2023palm,Table 1 (540B); Sec. 3: 780B tokens,no (recheck against PDF)
+LLaMA-65B,2023,2023-02,65,65,1400,dense,touvron2023llama,"Table 2: 65B, 1.4T tokens",no (recheck against PDF)
+Llama 2 70B,2023,2023-07,70,70,2000,dense,touvron2023llama2,"Table 1: 70B, 2.0T tokens",no (recheck against PDF)
+Mixtral 8x7B,2024,2024-01,47,13,,sparse MoE,jiang2024mixtral,"Sec. 2: 47B total, 13B active parameters",no (recheck against PDF)
+Llama 3.1 405B,2024,2024-07,405,405,15600,dense,dubey2024llama,Sec. 1 'Scale': 405B parameters on 15.6T text tokens,yes
+DeepSeek-V3,2024,2024-12,671,37,14800,sparse MoE,liu2024deepseekv3,"Abstract: 671B total, 37B activated, 14.8T tokens",yes
