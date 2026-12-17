@@ -1,0 +1,27 @@
+system,year,source_key,primary_layer,uses_layers,mechanisms,coding_evidence
+MYCIN,1984,buchanan1984rule,2,,,"Rule base with backward chaining (L2); certainty factors are hand-assigned, not learned"
+Random forest,2001,breiman2001random,3,,,Ensemble of trees fitted to supplied features (L3); no learned representation
+LeNet-5,1998,lecun1998gradient,4,,,Convolutional network trained end to end (L4)
+Seq2seq LSTM,2014,sutskever2014sequence,4,,generate,Gated recurrent encoder-decoder (L4); autoregressive decoding
+AlphaGo,2016,silver2016mastering,4,2,,Policy/value networks (L4) combined with Monte Carlo tree search (L2)
+Attention NMT,2014,bahdanau2015neural,5,4,generate,Attention (L5) over recurrent encoder states (L4)
+Transformer,2017,vaswani2017attention,6,4;5,efficiency,"Self-attention backbone (L5, L6) in a deep network (L4); parallel training"
+Mamba,2023,gu2023mamba,6,4,efficiency,Selective state-space backbone (L6 by capability) without attention
+BERT,2018,devlin2019bert,7,4;5;6,scale,Transformer encoder (L4-L6) pretrained self-supervised and fine-tuned (L7)
+MACE-MP-0,2023,batatia2024foundation,7,4,scale,Equivariant message-passing network (L4) broadly pretrained and fine-tuned (L7)
+GPT-3,2020,brown2020language,8,4;5;6;7,scale;generate,Pretrained Transformer (L4-L7) used through generation and in-context learning (L8)
+Latent diffusion,2022,rombach2022high,8,4;5;6;7;10,generate;efficiency,Diffusion in autoencoder latent space (L4) with cross-attention (L5) to a Transformer text encoder (L6); large-scale pretraining on LAION (L7); text-to-image (L10)
+AlphaFold 2,2021,jumper2021highly,6,4;5,retrieve,"Evoformer attention architecture (L5, L6); MSA and template database search at inference"
+AlphaFold 3,2024,abramson2024accurate,8,4;5;6,generate;retrieve,Pairformer trunk (L4-L6) with diffusion structure generation (L8); MSA search at inference
+GraphCast,2023,lam2023graphcast,4,,,"Graph neural network (L4); no attention, no Transformer"
+InstructGPT,2022,ouyang2022training,9,4;5;6;7;8,align,RLHF (L9) applied to pretrained GPT-3 (L4-L8)
+RETRO,2021,borgeaud2022improving,9,4;5;6;7;8,retrieve;efficiency,Autoregressive Transformer LM (L4-L8) with chunked retrieval from a database (L9)
+Toolformer,2023,schick2023toolformer,9,4;5;6;7;8,retrieve,Pretrained LM (L4-L8) fine-tuned to call APIs incl. search and QA (L9)
+DeepSeek-R1,2025,guo2025deepseekr1,9,4;5;6;7;8,align;scale,RL reasoning post-training (L9) on DeepSeek-V3 base (L4-L8); test-time compute
+AlphaGeometry,2024,trinh2024solving,2,4;5;6,generate,Symbolic deduction engine (L2) paired with a task-specific Transformer LM (L4-L6); LM not broadly pretrained
+CLIP,2021,radford2021learning,10,4;5;6;7,scale,Contrastive image-text pretraining (L7) of Transformer encoders (L4-L6); joint embedding of two modalities (L10)
+Flamingo,2022,alayrac2022flamingo,10,4;5;6;7;8,generate,Frozen pretrained LM (L4-L8) with vision encoder and cross-attention (L10)
+PaLM-E,2023,driess2023palme,10,4;5;6;7;8;11,generate,"Sensor embeddings injected into PaLM (L4-L8, L10); closed-loop planning with low-level policies (L11)"
+ReAct,2022,yao2022react,11,4;5;6;7;8;9,retrieve,Prompted LLM (L4-L8) issuing search/API actions (L9) in a reason-act-observe loop (L11)
+Generative Agents,2023,park2023generative,11,4;5;6;7;8;9,retrieve,"LLM (L4-L8) with memory stream retrieval (L9), reflection and planning loop (L11)"
+Coscientist,2023,boiko2023autonomous,11,4;5;6;7;8;9,retrieve;responsibility,"GPT-4 planner (L4-L8) using web search, documentation and code execution (L9) to run lab hardware (L11)"

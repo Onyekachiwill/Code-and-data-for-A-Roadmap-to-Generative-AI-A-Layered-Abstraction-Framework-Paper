@@ -1,0 +1,4 @@
+year,scenario,value_TWh,low_TWh,high_TWh,note,source_key,source_locator
+2024,Estimate,415,,,"about 1.5% of world electricity",iea2025energy,"Executive summary: 415 TWh in 2024"
+2030,Base Case,945,,,"more than double 2024",iea2025energy,"Executive summary: around 945 TWh by 2030"
+2035,Base Case,1200,700,1700,"range spans IEA sensitivity cases (Headwinds to Lift-Off)",iea2025energy,"Executive summary: around 1200 TWh by 2035; 700-1700 TWh across cases"

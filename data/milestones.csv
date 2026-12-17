@@ -1,0 +1,32 @@
+layer,year,work,source_key,year_basis
+1,1948,Information theory (Shannon),shannon1948mathematical,journal publication
+1,1951,Stochastic approximation (Robbins & Monro),robbins1951stochastic,journal publication
+2,1956,Dartmouth proposal for AI research,mccarthy2006proposal,proposal dated 1955; workshop 1956
+2,1976,Physical symbol system hypothesis,newell1976computer,journal publication
+2,1984,MYCIN rule-based expert system,buchanan1984rule,book publication
+3,1988,Probabilistic reasoning / Bayesian networks,pearl1988probabilistic,book publication
+3,1995,Support vector networks,cortes1995support,journal publication
+3,2001,Random forests,breiman2001random,journal publication
+4,1986,Back-propagation,rumelhart1986learning,journal publication
+4,1997,Long short-term memory,hochreiter1997long,journal publication
+4,1998,Convolutional networks (LeNet-5),lecun1998gradient,journal publication
+4,2012,AlexNet,krizhevsky2012imagenet,conference publication
+4,2015,Residual networks,he2016deep,arXiv preprint (CVPR 2016)
+5,2014,Neural attention for translation,bahdanau2015neural,arXiv preprint (ICLR 2015)
+5,2015,Global/local attention,luong2015effective,conference publication
+6,2017,Transformer,vaswani2017attention,arXiv preprint / NeurIPS 2017
+6,2023,Selective state-space models (Mamba),gu2023mamba,arXiv preprint
+7,2018,BERT,devlin2019bert,arXiv preprint (NAACL 2019)
+7,2021,'Foundation models' term,bommasani2021opportunities,arXiv preprint
+8,2020,GPT-3 few-shot learning,brown2020language,arXiv preprint / NeurIPS 2020
+8,2020,Denoising diffusion (DDPM),ho2020denoising,arXiv preprint / NeurIPS 2020
+9,2020,Retrieval-augmented generation,lewis2020retrieval,arXiv preprint / NeurIPS 2020
+9,2022,InstructGPT (RLHF),ouyang2022training,arXiv preprint / NeurIPS 2022
+9,2023,Direct preference optimization,rafailov2023direct,arXiv preprint / NeurIPS 2023
+9,2025,RL-trained reasoning (DeepSeek-R1),guo2025deepseekr1,arXiv preprint
+10,2021,CLIP,radford2021learning,arXiv preprint / ICML 2021
+10,2022,Flamingo,alayrac2022flamingo,arXiv preprint / NeurIPS 2022
+10,2023,PaLM-E,driess2023palme,arXiv preprint / ICML 2023
+11,2022,ReAct,yao2022react,arXiv preprint (ICLR 2023)
+11,2023,SWE-bench,jimenez2024swebench,arXiv preprint (ICLR 2024)
+11,2024,OSWorld,xie2024osworld,arXiv preprint / NeurIPS 2024
