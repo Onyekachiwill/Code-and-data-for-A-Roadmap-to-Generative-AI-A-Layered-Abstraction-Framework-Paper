@@ -1,0 +1,27 @@
+system,year,source_key,primary_layer,uses_layers,mechanisms,note
+MYCIN,1984,buchanan1984rule,2,1,,Rule-based expert system
+Random forest,2001,breiman2001random,3,1,,Ensemble statistical learner on given features
+LeNet-5,1998,lecun1998gradient,4,1;3,,Learned convolutional features
+Seq2seq LSTM,2014,sutskever2014sequence,4,1;3,generate,Recurrent encoder-decoder
+AlphaGo,2016,silver2016mastering,4,1;2;3,scale,Neural networks + tree search + RL (L2 re-emergence)
+Attention NMT,2014,bahdanau2015neural,5,1;4,generate,Attention over recurrent states
+Transformer,2017,vaswani2017attention,6,1;4;5,efficiency,Self-attention replaces recurrence
+Mamba,2023,gu2023mamba,6,1;4,efficiency,Non-attention sequence architecture
+BERT,2018,devlin2019bert,7,1;4;5;6,scale,Self-supervised pretraining (non-generative use)
+MACE-MP-0,2023,batatia2024foundation,7,1;4,scale,Atomistic foundation potential
+GPT-3,2020,brown2020language,8,1;4;5;6;7,scale;generate,Autoregressive LLM; in-context learning
+Latent diffusion,2022,rombach2022high,8,1;4;5;7;10,generate;efficiency,Text-conditioned image generation
+AlphaFold 2,2021,jumper2021highly,6,1;3;4;5,,Attention-based scientific architecture
+AlphaFold 3,2024,abramson2024accurate,8,1;4;5;6,generate,Diffusion-based structure generation
+GraphCast,2023,lam2023graphcast,4,1;3,,Graph neural network; no Transformer
+InstructGPT,2022,ouyang2022training,9,4;5;6;7;8,align,RLHF on a pretrained LLM
+RETRO,2021,borgeaud2022improving,9,6;7;8,retrieve;efficiency,Retrieval built into the model
+Toolformer,2023,schick2023toolformer,9,6;7;8,retrieve,Self-supervised tool use
+DeepSeek-R1,2025,guo2025deepseekr1,9,6;7;8,align;scale,RL post-training for reasoning; test-time compute
+AlphaGeometry,2024,trinh2024solving,2,6;7;8,generate,Neural LM + symbolic deduction engine
+CLIP,2021,radford2021learning,10,4;6;7,scale,Contrastive image-text pretraining
+Flamingo,2022,alayrac2022flamingo,10,6;7;8,generate,Vision-language generation
+PaLM-E,2023,driess2023palme,10,6;7;8;11,generate,Embodied multimodal LM
+ReAct,2022,yao2022react,11,6;7;8;9,retrieve,Interleaved reasoning and actions
+Generative Agents,2023,park2023generative,11,7;8;9,retrieve,Memory + reflection + planning
+Coscientist,2023,boiko2023autonomous,11,8;9,retrieve;responsibility,LLM agent operating lab tools
