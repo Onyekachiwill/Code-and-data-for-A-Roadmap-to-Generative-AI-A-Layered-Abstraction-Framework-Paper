@@ -448,10 +448,10 @@ def fig_iea() -> None:
     ax.errorbar(i, r.value_TWh, yerr=[[r.value_TWh - r.low_TWh], [r.high_TWh - r.value_TWh]],
                 fmt="none", ecolor=INK2, capsize=5, lw=1.2)
     for k, row in df.iterrows():
-        ax.text(k, row.value_TWh / 2, f"{row.value_TWh:,.0f}", ha="center", color="white", fontsize=8, fontweight="bold")
-    ax.text(i + 0.3, r.high_TWh, "700–1,700 TWh\nacross IEA cases", fontsize=6.5, color=INK2, va="top")
+        ax.text(k, row.value_TWh / 2, f"{row.value_TWh:.0f}", ha="center", color="white", fontsize=8, fontweight="bold")
+    ax.text(i + 0.3, r.high_TWh, "700–1700 TWh\nacross IEA cases", fontsize=6.5, color=INK2, va="top")
     ax.set_ylabel("Electricity consumption (TWh)")
-    ax.set_title("Global data-centre electricity, IEA (2025) Base Case")
+    ax.set_title("Global data-center electricity, IEA (2025) Base Case")
     ax.grid(axis="x", visible=False)
     ax.set_ylim(0, 1850)
     ax.set_axisbelow(True)
