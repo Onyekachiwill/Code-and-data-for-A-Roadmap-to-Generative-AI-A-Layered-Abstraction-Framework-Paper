@@ -303,13 +303,20 @@ def fig_chinchilla() -> None:
                 ecolor=CAT[1], capsize=3, lw=1.4)
     ax.text(1.25e26, lo * 0.85, "refit 80% CI\nat 10$^{26}$ (4\u201340)", fontsize=5.6, color=INK2, va="top", ha="center")
     ax.axhline(20, color=MUTED, lw=0.9, ls="--")
-    ax.text(1.3e20, 22.5, "20 tokens/param", fontsize=6.0, color=INK2)
+    ax.text(1.3e20, 17.5, "20 tokens/param", fontsize=6.0, color=INK2, va="top")
     Cm = 6 * models.params_total_B * 1e9 * models.train_tokens_B * 1e9
     ratio = models.train_tokens_B / models.params_total_B
     ax.scatter(Cm, ratio, s=30, color=INK2, zorder=3, edgecolor="white", linewidth=1.0, label="Disclosed dense models")
     for (_, r), c, q in zip(models.iterrows(), Cm, ratio):
-        off = (3, -9) if r.model == "Chinchilla" else (3, 3)
-        ax.annotate(r.model, (c, q), xytext=off, textcoords="offset points", fontsize=5.4, color=INK2)
+        # offsets (points) and alignment chosen so that no label overlaps a point, line or other label
+        place = {"Chinchilla": ((4, -11), "left"), "LLaMA-65B": ((-18, -16), "right"),
+                 "Llama 2 70B": ((6, 12), "left"), "Gopher": ((-6, -4), "right"),
+                 "PaLM": ((5, 2), "left")}
+        off, ha = place.get(r.model, ((3, 3), "left"))
+        lead = dict(arrowprops=dict(arrowstyle="-", color=MUTED, lw=0.5, shrinkA=0, shrinkB=2)) \
+            if r.model in ("LLaMA-65B", "Llama 2 70B") else {}
+        ax.annotate(r.model, (c, q), xytext=off, textcoords="offset points", fontsize=5.4, color=INK2,
+                    ha=ha, **lead)
     ax.set_xscale("log"); ax.set_yscale("log")
     ax.set_ylim(0.3, 900)
     ax.set_xlabel("Training compute C ≈ 6ND (FLOPs)")
