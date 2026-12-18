@@ -386,7 +386,7 @@ def fig_agent_orchestration() -> None:
     D, M, L = BLUE_RAMP[10], BLUE_RAMP[7], BLUE_RAMP[2]
     # top row
     box(0.2, 5.2, 2.2, 1.0, "User goal", "task + constraints", L, INK)
-    box(3.5, 5.2, 3.0, 1.0, "Orchestrator", "plan, decompose, assign  [L8-L9]", D)
+    box(3.5, 5.2, 3.0, 1.0, "Orchestrator", "plan, decompose, assign  [L8\u2013L9]", D)
     box(8.1, 5.2, 2.4, 1.0, "Human approval", "consequential actions", CAT[3], INK)
     path([(2.4, 5.7), (3.5, 5.7)])
     path([(6.5, 5.7), (8.1, 5.7)], both=True); label(7.3, 6.0, "request / decision")
@@ -397,7 +397,7 @@ def fig_agent_orchestration() -> None:
     xs = [1.65, 5.0, 8.35]
     for x in xs:
         path([(x, 4.55), (x, 3.95)])
-    agents = [("Retrieval agent", "search, documents  [L9]"), ("Analysis agent", "reason, compute  [L8-L9]"),
+    agents = [("Retrieval agent", "search, documents  [L9]"), ("Analysis agent", "reason, compute  [L8\u2013L9]"),
               ("Perception agent", "images, sensors  [L10]")]
     for x, (t, sname) in zip(xs, agents):
         box(x - 1.45, 3.0, 2.9, 0.95, t, sname, M)
@@ -406,7 +406,7 @@ def fig_agent_orchestration() -> None:
         path([(x, 3.0), (x, 2.45)], head=False)
     path([(1.65, 2.45), (8.35, 2.45)], head=False)
     path([(2.4, 2.45), (2.4, 1.95)])
-    label(5.0, 2.65, "tool calls and actions")
+    label(6.65, 2.65, "tool calls and actions")
     # bottom row
     box(0.2, 1.0, 4.4, 0.95, "Tools & environment", "APIs, code, databases, lab  [L9, L11]", L, INK)
     box(5.3, 1.0, 2.2, 0.95, "Verifier", "check results", CAT[2], INK)
