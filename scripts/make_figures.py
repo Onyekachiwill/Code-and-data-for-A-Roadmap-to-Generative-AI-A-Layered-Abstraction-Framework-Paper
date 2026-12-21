@@ -303,13 +303,20 @@ def fig_chinchilla() -> None:
                 ecolor=CAT[1], capsize=3, lw=1.4)
     ax.text(1.25e26, lo * 0.85, "refit 80% CI\nat 10$^{26}$ (4\u201340)", fontsize=5.6, color=INK2, va="top", ha="center")
     ax.axhline(20, color=MUTED, lw=0.9, ls="--")
-    ax.text(1.3e20, 22.5, "20 tokens/param", fontsize=6.0, color=INK2)
+    ax.text(1.3e20, 17.5, "20 tokens/param", fontsize=6.0, color=INK2, va="top")
     Cm = 6 * models.params_total_B * 1e9 * models.train_tokens_B * 1e9
     ratio = models.train_tokens_B / models.params_total_B
     ax.scatter(Cm, ratio, s=30, color=INK2, zorder=3, edgecolor="white", linewidth=1.0, label="Disclosed dense models")
     for (_, r), c, q in zip(models.iterrows(), Cm, ratio):
-        off = (3, -9) if r.model == "Chinchilla" else (3, 3)
-        ax.annotate(r.model, (c, q), xytext=off, textcoords="offset points", fontsize=5.4, color=INK2)
+        # offsets (points) and alignment chosen so that no label overlaps a point, line or other label
+        place = {"Chinchilla": ((4, -11), "left"), "LLaMA-65B": ((-18, -16), "right"),
+                 "Llama 2 70B": ((6, 12), "left"), "Gopher": ((-6, -4), "right"),
+                 "PaLM": ((5, 2), "left")}
+        off, ha = place.get(r.model, ((3, 3), "left"))
+        lead = dict(arrowprops=dict(arrowstyle="-", color=MUTED, lw=0.5, shrinkA=0, shrinkB=2)) \
+            if r.model in ("LLaMA-65B", "Llama 2 70B") else {}
+        ax.annotate(r.model, (c, q), xytext=off, textcoords="offset points", fontsize=5.4, color=INK2,
+                    ha=ha, **lead)
     ax.set_xscale("log"); ax.set_yscale("log")
     ax.set_ylim(0.3, 900)
     ax.set_xlabel("Training compute C ≈ 6ND (FLOPs)")
@@ -379,7 +386,7 @@ def fig_agent_orchestration() -> None:
     D, M, L = BLUE_RAMP[10], BLUE_RAMP[7], BLUE_RAMP[2]
     # top row
     box(0.2, 5.2, 2.2, 1.0, "User goal", "task + constraints", L, INK)
-    box(3.5, 5.2, 3.0, 1.0, "Orchestrator", "plan, decompose, assign  [L8-L9]", D)
+    box(3.5, 5.2, 3.0, 1.0, "Orchestrator", "plan, decompose, assign  [L8\u2013L9]", D)
     box(8.1, 5.2, 2.4, 1.0, "Human approval", "consequential actions", CAT[3], INK)
     path([(2.4, 5.7), (3.5, 5.7)])
     path([(6.5, 5.7), (8.1, 5.7)], both=True); label(7.3, 6.0, "request / decision")
@@ -390,7 +397,7 @@ def fig_agent_orchestration() -> None:
     xs = [1.65, 5.0, 8.35]
     for x in xs:
         path([(x, 4.55), (x, 3.95)])
-    agents = [("Retrieval agent", "search, documents  [L9]"), ("Analysis agent", "reason, compute  [L8-L9]"),
+    agents = [("Retrieval agent", "search, documents  [L9]"), ("Analysis agent", "reason, compute  [L8\u2013L9]"),
               ("Perception agent", "images, sensors  [L10]")]
     for x, (t, sname) in zip(xs, agents):
         box(x - 1.45, 3.0, 2.9, 0.95, t, sname, M)
@@ -399,7 +406,7 @@ def fig_agent_orchestration() -> None:
         path([(x, 3.0), (x, 2.45)], head=False)
     path([(1.65, 2.45), (8.35, 2.45)], head=False)
     path([(2.4, 2.45), (2.4, 1.95)])
-    label(5.0, 2.65, "tool calls and actions")
+    label(6.65, 2.65, "tool calls and actions")
     # bottom row
     box(0.2, 1.0, 4.4, 0.95, "Tools & environment", "APIs, code, databases, lab  [L9, L11]", L, INK)
     box(5.3, 1.0, 2.2, 0.95, "Verifier", "check results", CAT[2], INK)
@@ -441,10 +448,10 @@ def fig_iea() -> None:
     ax.errorbar(i, r.value_TWh, yerr=[[r.value_TWh - r.low_TWh], [r.high_TWh - r.value_TWh]],
                 fmt="none", ecolor=INK2, capsize=5, lw=1.2)
     for k, row in df.iterrows():
-        ax.text(k, row.value_TWh / 2, f"{row.value_TWh:,.0f}", ha="center", color="white", fontsize=8, fontweight="bold")
-    ax.text(i + 0.3, r.high_TWh, "700–1,700 TWh\nacross IEA cases", fontsize=6.5, color=INK2, va="top")
+        ax.text(k, row.value_TWh / 2, f"{row.value_TWh:.0f}", ha="center", color="white", fontsize=8, fontweight="bold")
+    ax.text(i + 0.3, r.high_TWh, "700–1700 TWh\nacross IEA cases", fontsize=6.5, color=INK2, va="top")
     ax.set_ylabel("Electricity consumption (TWh)")
-    ax.set_title("Global data-centre electricity, IEA (2025) Base Case")
+    ax.set_title("Global data-center electricity, IEA (2025) Base Case")
     ax.grid(axis="x", visible=False)
     ax.set_ylim(0, 1850)
     ax.set_axisbelow(True)
